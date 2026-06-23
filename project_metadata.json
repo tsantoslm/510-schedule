@@ -1,0 +1,20 @@
+{
+  "project_name": "510 Schedule",
+  "project_id": "TgoqQFY77gYJYrswxRH2TW",
+  "task_count": 2,
+  "exported_at": "2026-06-23T13:10:43Z",
+  "tasks": [
+    {
+      "id": "3Z3nnhMdYtVtzvk2v6yWLI",
+      "title": "How to Wake Up",
+      "url": "https://manus.im/app/3Z3nnhMdYtVtzvk2v6yWLI",
+      "status": "stopped"
+    },
+    {
+      "id": "PdatjsShdpFKYdhDNkrLCo",
+      "title": "Create Daily Email Dashboard from Google Sheets Tab",
+      "url": "https://manus.im/app/PdatjsShdpFKYdhDNkrLCo",
+      "status": "stopped"
+    }
+  ]
+}
